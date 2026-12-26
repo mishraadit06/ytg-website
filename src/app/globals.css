@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  --ytg-navy: #082f66;
+  --ytg-navy-dark: #051e42;
+  --ytg-green: #159447;
+  --ytg-green-dark: #107638;
+  --ytg-bg-soft: #f6f8fb;
+  --ytg-bg-tint: #eef3f9;
+  --ytg-border: #dce4f0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: #0f2747;
+  background-color: #ffffff;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+:focus-visible {
+  outline: 2px solid var(--ytg-green);
+  outline-offset: 2px;
+}
