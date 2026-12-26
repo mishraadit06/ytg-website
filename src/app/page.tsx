@@ -265,7 +265,7 @@ export default function HomePage() {
           </Link>
         </div>
 
-        <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {servicesData.map((service) => (
             <Link
               key={service.slug}
@@ -292,6 +292,31 @@ export default function HomePage() {
               </span>
             </Link>
           ))}
+
+          <Link
+            href="/contact/"
+            className="group flex flex-col justify-between rounded-2xl border border-[#159447]/30 bg-[#f2fbf5] p-6 transition-all hover:border-[#159447] hover:shadow-md"
+          >
+            <div>
+              <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-[#159447] text-white">
+                <MessageSquareText className="h-5 w-5" />
+              </div>
+              <p className="mt-4 text-xs font-semibold uppercase tracking-wider text-[#159447]">
+                Custom Requirement
+              </p>
+              <h3 className="mt-1 text-lg font-bold text-[#082F66]">
+                Need Combined Support?
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-slate-600">
+                Not sure which filing or registration applies first? Share your
+                requirement and we will guide you on the right scope.
+              </p>
+            </div>
+            <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-[#159447]">
+              Request a Consultation
+              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+            </span>
+          </Link>
         </div>
       </section>
 

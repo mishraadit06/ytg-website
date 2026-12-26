@@ -90,48 +90,50 @@ export const servicesData: ServiceItem[] = [
           "We help reconcile your Form 16, bank statements, and Form 26AS/AIS figures so discrepancies are identified before filing.",
       },
     ],
-    relatedSlugs: ["tds-return-filing", "accounting-services", "business-tax-compliance"],
+    relatedSlugs: ["tds-return-filing", "accounting-services", "gst-services"],
   },
   {
-    slug: "gst-registration",
-    title: "GST Registration",
-    shortTitle: "GST Registration",
+    slug: "gst-services",
+    title: "GST Registration & Return Filing",
+    shortTitle: "GST Registration & Return Filing",
     group: "GST",
-    iconName: "Receipt",
+    iconName: "FileCheck2",
     summary:
-      "End-to-end assistance with GST applicability checks, application preparation, and registration follow-up for new and growing businesses.",
-    seoTitle: "GST Registration Services Online Across India | Your Tax Guide",
+      "End-to-end GST registration, monthly or quarterly return filing, GSTR-2B reconciliation, and ongoing GST compliance support.",
+    seoTitle: "GST Registration & Return Filing Services Across India | Your Tax Guide",
     seoDescription:
-      "Practical GST registration assistance across India for proprietors, freelancers, startups, and businesses.",
+      "Practical GST registration, GSTR-1/GSTR-3B return filing, input tax credit reconciliation, and ongoing GST compliance support across India.",
     keywords: [
       "GST registration",
+      "GST return filing",
+      "GST compliance",
       "online GST services India",
-      "GST registration consultant India",
-      "business GST registration India",
+      "GSTR filing assistance",
     ],
     heroLead:
-      "Clear guidance on whether your business requires GST registration, document readiness, and structured application filing.",
+      "Complete GST lifecycle support — from evaluating applicability and obtaining your GSTIN to managing recurring returns and input tax credit reconciliation.",
     whoIsItFor: [
-      "New businesses and startups crossing applicable statutory thresholds",
-      "Inter-state suppliers, e-commerce sellers, and service providers",
-      "Sole proprietors, partnerships, LLPs, and private limited companies",
-      "Businesses opting for voluntary GST registration for B2B invoicing",
+      "New businesses, startups, and e-commerce sellers requiring GST registration",
+      "Regular GST-registered businesses filing GSTR-1 and GSTR-3B",
+      "Composition scheme taxpayers filing periodic statements",
+      "Businesses needing help resolving GSTR-2B input tax credit mismatches or GST amendments",
     ],
     scopeOfSupport: [
-      "Assessment of GST registration requirement and registration type",
-      "Checklist and verification of business address and identity documents",
-      "Preparation and submission of the GST registration application",
-      "Support with portal clarifications or queries raised during verification",
-      "Post-registration orientation for invoicing and return filing schedules",
+      "Assessment of GST registration requirement and document readiness",
+      "Preparation and submission of GST registration applications and portal query replies",
+      "Review of sales and purchase registers for accurate HSN/SAC and tax classification",
+      "Reconciliation of purchase invoices with GSTR-2B statements before claiming ITC",
+      "Preparation and filing support for monthly/quarterly GST returns and Nil returns",
+      "Guidance on GST amendments, cancellation, or routine department notices",
     ],
     documentsChecklist: [
-      "Identity and address proof of proprietor, partners, or directors",
-      "Business constitution proof (partnership deed, COI, etc., if applicable)",
+      "Identity, address proof, and business constitution proof (for new registration)",
       "Principal place of business proof (electricity bill, rent agreement, NOC)",
-      "Bank account details for the business entity",
+      "Monthly or quarterly sales invoices, credit/debit notes, and purchase bills",
+      "Bank account details and portal access (shared securely post-engagement)",
     ],
     processNote:
-      "Approval timelines and verification steps depend on the GST portal and jurisdictional officer review. We keep you informed at each stage.",
+      "GST registration approvals and statutory due dates are governed by GST portal rules and notifications. We verify current schedules before each filing cycle.",
     faqs: [
       {
         question: "Is GST registration mandatory for every small business?",
@@ -139,58 +141,9 @@ export const servicesData: ServiceItem[] = [
           "Not always. Applicability depends on aggregate turnover, nature of supply (goods vs. services), inter-state transactions, and e-commerce rules under current GST law.",
       },
       {
-        question: "What happens after GST registration is approved?",
-        answer:
-          "Once GSTIN is allotted, periodic GST returns must be filed as applicable—even if there are nil transactions in a period.",
-      },
-    ],
-    relatedSlugs: ["gst-return-filing", "msme-udyam-registration", "business-tax-compliance"],
-  },
-  {
-    slug: "gst-return-filing",
-    title: "GST Return Filing & Compliance",
-    shortTitle: "GST Return Filing",
-    group: "GST",
-    iconName: "FileCheck2",
-    summary:
-      "Recurring GST return preparation, invoice reconciliation, and ongoing compliance support to help businesses stay organised.",
-    seoTitle: "GST Return Filing & Compliance Online Across India | Your Tax Guide",
-    seoDescription:
-      "Reliable GST return filing, GSTR reconciliation, and ongoing GST compliance support across India.",
-    keywords: [
-      "GST return filing",
-      "GST compliance",
-      "online GST services India",
-      "GSTR filing assistance",
-    ],
-    heroLead:
-      "Structured monthly or quarterly GST return preparation, input tax credit reconciliation, and compliance tracking for registered businesses.",
-    whoIsItFor: [
-      "Regular GST-registered businesses filing GSTR-1 and GSTR-3B",
-      "Composition scheme taxpayers filing periodic statements",
-      "Service providers, traders, manufacturers, and e-commerce sellers",
-      "Businesses needing help resolving GSTR-2B input tax credit mismatches",
-    ],
-    scopeOfSupport: [
-      "Review of sales and purchase registers for accurate tax classification",
-      "Reconciliation of purchase invoices with GSTR-2B statements",
-      "Preparation and filing support for applicable GST returns",
-      "Challan preparation guidance and compliance calendar reminders",
-      "Assistance with GST amendments, cancellation, or routine notices",
-    ],
-    documentsChecklist: [
-      "Monthly or quarterly sales invoices and credit/debit notes",
-      "Purchase invoices and vendor GST details",
-      "Bank statements or payment summaries for tax adjustment",
-      "Existing GST portal credentials (handled securely after engagement)",
-    ],
-    processNote:
-      "Statutory due dates and late-fee rules are governed by GST notifications and may change. We verify current schedules before each filing cycle.",
-    faqs: [
-      {
         question: "Do I need to file GST returns if there were no sales?",
         answer:
-          "Yes, registered taxpayers are generally required to file Nil returns for periods with no outward or inward supplies.",
+          "Yes. Once GSTIN is allotted, periodic Nil returns must generally be filed for every tax period even if there are no outward or inward supplies.",
       },
       {
         question: "Can you help reconcile vendor invoices with GSTR-2B?",
@@ -198,7 +151,7 @@ export const servicesData: ServiceItem[] = [
           "Yes. We review purchase records against GSTR-2B to flag missing vendor filings or mismatches before return submission.",
       },
     ],
-    relatedSlugs: ["gst-registration", "accounting-services", "business-tax-compliance"],
+    relatedSlugs: ["accounting-services", "tds-return-filing", "msme-udyam-registration"],
   },
   {
     slug: "tds-return-filing",
@@ -251,53 +204,53 @@ export const servicesData: ServiceItem[] = [
           "Yes, we assist with preparing and submitting TDS correction statements through TRACES where permitted.",
       },
     ],
-    relatedSlugs: ["income-tax-return-filing", "accounting-services", "business-tax-compliance"],
+    relatedSlugs: ["income-tax-return-filing", "accounting-services", "gst-services"],
   },
   {
-    slug: "business-tax-compliance",
-    title: "Business Tax Compliance",
-    shortTitle: "Business Tax Compliance",
-    group: "Business compliance",
-    iconName: "Building2",
+    slug: "accounting-services",
+    title: "Bookkeeping & Accounting Services",
+    shortTitle: "Accounting Services",
+    group: "Accounting",
+    iconName: "Calculator",
     summary:
-      "Ongoing business tax compliance, advance tax planning support, and recurring statutory coordination for growing enterprises.",
-    seoTitle: "Business Tax Compliance Services Across India | Your Tax Guide",
+      "Day-to-day bookkeeping, ledger reconciliation, financial statement preparation, and accounting support for small businesses.",
+    seoTitle: "Bookkeeping & Accounting Services for Small Businesses | Your Tax Guide",
     seoDescription:
-      "Structured business tax compliance and recurring statutory support for startups, firms, and established businesses across India.",
+      "Reliable bookkeeping, bank reconciliation, and accounting support for small businesses, freelancers, and startups across India.",
     keywords: [
-      "business tax compliance",
-      "recurring compliance support",
-      "tax compliance consultant India",
-      "small business tax compliance India",
+      "bookkeeping and accounting services for small businesses",
+      "online accounting services India",
+      "small business bookkeeping India",
+      "ledger reconciliation support",
     ],
     heroLead:
-      "Coordinated tax and regulatory compliance support designed to keep proprietors, partnerships, LLPs, and companies organised year-round.",
+      "Clean, structured books of accounts that keep your cash flow visible and make GST, TDS, and income tax filings straightforward.",
     whoIsItFor: [
-      "Startups and growing businesses managing multiple tax registrations",
-      "Proprietorships, partnership firms, LLPs, and private companies",
-      "Business owners seeking a single point of coordination for ITR, GST, TDS, and books",
+      "Small businesses, traders, and service agencies",
+      "Startups and growing enterprises needing regular monthly bookkeeping",
+      "Proprietors and professionals preparing year-end financial statements",
     ],
     scopeOfSupport: [
-      "Mapping applicable direct and indirect tax obligations for your entity",
-      "Coordinating recurring GST, TDS, and advance tax compliance schedules",
-      "Periodic financial and tax-readiness reviews with your bookkeeping data",
-      "Support with routine tax department correspondence and documentation",
+      "Recording sales, purchases, expenses, and bank transactions",
+      "Bank, cash, and party ledger reconciliation",
+      "Preparation of trial balance, profit & loss summary, and balance sheet",
+      "Alignment of accounting records with GST and TDS filings",
     ],
     documentsChecklist: [
-      "Entity registration documents and existing tax numbers (GSTIN, TAN, PAN)",
-      "Prior-year tax returns and financial statements",
-      "Current bookkeeping or accounting software summary",
+      "Bank statements and digital payment summaries",
+      "Sales invoices, purchase bills, and expense vouchers",
+      "Prior-period closing balances or existing accounting data",
     ],
     processNote:
-      "Scope of recurring compliance support is tailored to your entity structure and confirmed clearly before engagement begins.",
+      "Engagement frequency (monthly, quarterly, or annual) is agreed based on your transaction volume and reporting needs.",
     faqs: [
       {
-        question: "Can we combine accounting, GST, and TDS under one compliance plan?",
+        question: "How does regular bookkeeping help with tax compliance?",
         answer:
-          "Yes. We structure combined support scopes based on your transaction volume and applicable filings.",
+          "Up-to-date books ensure accurate GST input credit tracking, timely TDS reconciliation, and smoother annual ITR preparation.",
       },
     ],
-    relatedSlugs: ["accounting-services", "gst-return-filing", "tds-return-filing"],
+    relatedSlugs: ["gst-services", "tds-return-filing", "income-tax-return-filing"],
   },
   {
     slug: "fssai-services",
@@ -343,7 +296,7 @@ export const servicesData: ServiceItem[] = [
           "Eligibility depends on annual turnover, business activity (manufacturing, trading, catering), and capacity under FSSAI rules. We review your business model before applying.",
       },
     ],
-    relatedSlugs: ["gst-registration", "msme-udyam-registration", "trademark-registration"],
+    relatedSlugs: ["gst-services", "msme-udyam-registration", "trademark-registration"],
   },
   {
     slug: "trademark-registration",
@@ -390,7 +343,7 @@ export const servicesData: ServiceItem[] = [
           "A preliminary search helps identify identical or confusingly similar existing marks in your class, reducing the risk of avoidable objections.",
       },
     ],
-    relatedSlugs: ["msme-udyam-registration", "fssai-services", "gst-registration"],
+    relatedSlugs: ["msme-udyam-registration", "fssai-services", "gst-services"],
   },
   {
     slug: "msme-udyam-registration",
@@ -436,53 +389,7 @@ export const servicesData: ServiceItem[] = [
           "Eligible micro and small service enterprises meeting current statutory criteria can apply under appropriate service NIC codes.",
       },
     ],
-    relatedSlugs: ["gst-registration", "trademark-registration", "business-tax-compliance"],
-  },
-  {
-    slug: "accounting-services",
-    title: "Bookkeeping & Accounting Services",
-    shortTitle: "Accounting Services",
-    group: "Accounting",
-    iconName: "Calculator",
-    summary:
-      "Day-to-day bookkeeping, ledger reconciliation, financial statement preparation, and accounting support for small businesses.",
-    seoTitle: "Bookkeeping & Accounting Services for Small Businesses | Your Tax Guide",
-    seoDescription:
-      "Reliable bookkeeping, bank reconciliation, and accounting support for small businesses, freelancers, and startups across India.",
-    keywords: [
-      "bookkeeping and accounting services for small businesses",
-      "online accounting services India",
-      "small business bookkeeping India",
-      "ledger reconciliation support",
-    ],
-    heroLead:
-      "Clean, structured books of accounts that keep your cash flow visible and make GST, TDS, and income tax filings straightforward.",
-    whoIsItFor: [
-      "Small businesses, traders, and service agencies",
-      "Startups and growing enterprises needing regular monthly bookkeeping",
-      "Proprietors and professionals preparing year-end financial statements",
-    ],
-    scopeOfSupport: [
-      "Recording sales, purchases, expenses, and bank transactions",
-      "Bank, cash, and party ledger reconciliation",
-      "Preparation of trial balance, profit & loss summary, and balance sheet",
-      "Alignment of accounting records with GST and TDS filings",
-    ],
-    documentsChecklist: [
-      "Bank statements and digital payment summaries",
-      "Sales invoices, purchase bills, and expense vouchers",
-      "Prior-period closing balances or existing accounting data",
-    ],
-    processNote:
-      "Engagement frequency (monthly, quarterly, or annual) is agreed based on your transaction volume and reporting needs.",
-    faqs: [
-      {
-        question: "How does regular bookkeeping help with tax compliance?",
-        answer:
-          "Up-to-date books ensure accurate GST input credit tracking, timely TDS reconciliation, and smoother annual ITR preparation.",
-      },
-    ],
-    relatedSlugs: ["gst-return-filing", "tds-return-filing", "income-tax-return-filing"],
+    relatedSlugs: ["gst-services", "trademark-registration", "accounting-services"],
   },
 ];
 

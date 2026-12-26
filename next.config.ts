@@ -5,6 +5,25 @@ const nextConfig: NextConfig = {
   images: {
     formats: ["image/avif", "image/webp"],
   },
+  async redirects() {
+    return [
+      {
+        source: "/services/gst-registration/",
+        destination: "/services/gst-services/",
+        permanent: true,
+      },
+      {
+        source: "/services/gst-return-filing/",
+        destination: "/services/gst-services/",
+        permanent: true,
+      },
+      {
+        source: "/services/business-tax-compliance/",
+        destination: "/services/",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {

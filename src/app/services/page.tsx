@@ -49,7 +49,7 @@ export default function ServicesHubPage() {
       </section>
 
       <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {servicesData.map((service) => (
             <div
               key={service.slug}
@@ -89,6 +89,30 @@ export default function ServicesHubPage() {
               </div>
             </div>
           ))}
+
+          <div className="flex flex-col justify-between rounded-2xl border border-[#159447]/30 bg-[#f2fbf5] p-6 shadow-sm">
+            <div>
+              <span className="rounded-full bg-white px-3 py-1 text-xs font-semibold text-[#159447]">
+                Consultation
+              </span>
+              <h2 className="mt-4 text-xl font-bold text-[#082F66]">
+                Need Combined or Ongoing Support?
+              </h2>
+              <p className="mt-2 text-sm leading-relaxed text-slate-600">
+                Tell us about your tax, GST, TDS, accounting, or registration
+                needs and we will help structure the right scope.
+              </p>
+            </div>
+            <div className="mt-6 border-t border-[#159447]/15 pt-4">
+              <Link
+                href="/contact/"
+                className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#159447] hover:underline"
+              >
+                Get a Consultation
+                <ArrowRight className="h-4 w-4" />
+              </Link>
+            </div>
+          </div>
         </div>
       </section>
     </>
