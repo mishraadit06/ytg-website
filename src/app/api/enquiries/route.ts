@@ -92,22 +92,45 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    // Persist to PostgreSQL
-    const saved = await insertEnquiry(data, ipHash);
+    let enquiryId = `YTG-${Date.now().toString(36).toUpperCase()}`;
+    let savedToDb = false;
 
-    // Send email notification (log failure safely without exposing secrets)
-    const emailResult = await sendEnquiryNotification(saved.id, data);
+    if (process.env.DATABASE_URL) {
+      try {
+        const saved = await insertEnquiry(data, ipHash);
+        enquiryId = saved.id;
+        savedToDb = true;
+      } catch (dbErr) {
+        console.error("[Enquiry DB Insert Failed]", {
+          message: dbErr instanceof Error ? dbErr.message : "Unknown DB error",
+        });
+      }
+    }
+
+    // Send email notification to connect@yourtaxguide.co.in
+    const emailResult = await sendEnquiryNotification(enquiryId, data);
     if (!emailResult.sent) {
       console.error("[Enquiry Email Notification Failed]", {
-        enquiryId: saved.id,
+        enquiryId,
         reason: emailResult.error,
       });
+    }
+
+    if (!savedToDb && !emailResult.sent) {
+      return NextResponse.json(
+        {
+          success: false,
+          error:
+            "Unable to deliver your enquiry right now due to server email/database configuration. Please email connect@yourtaxguide.co.in directly.",
+        },
+        { status: 500 }
+      );
     }
 
     return NextResponse.json(
       {
         success: true,
-        enquiryId: saved.id,
+        enquiryId,
         ...(!emailResult.sent
           ? {
               emailWarning:
@@ -126,7 +149,7 @@ export async function POST(request: NextRequest) {
       {
         success: false,
         error:
-          "Unable to save your enquiry right now due to a server configuration or database issue. Please email yourtaxguide9@gmail.com directly.",
+          "Unable to process your enquiry right now. Please email connect@yourtaxguide.co.in directly.",
       },
       { status: 500 }
     );

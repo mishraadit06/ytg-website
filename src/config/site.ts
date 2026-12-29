@@ -5,7 +5,7 @@ export const siteConfig = {
   url: (process.env.NEXT_PUBLIC_SITE_URL || "https://yourtaxguide.co.in").replace(/\/$/, ""),
   description:
     "Private tax, finance, accounting, and business-compliance consultancy serving clients across India (Pan-India), registered in Agra, Uttar Pradesh.",
-  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "yourtaxguide9@gmail.com",
+  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "connect@yourtaxguide.co.in",
   // Keep phone and WhatsApp blank until the owner confirms the public contact number
   phone: process.env.NEXT_PUBLIC_CONTACT_PHONE?.trim() || "",
   whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER?.trim() || "",

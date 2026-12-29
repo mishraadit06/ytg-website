@@ -46,7 +46,7 @@ Open `http://localhost:3000`.
 
 1. Create an account at [Resend](https://resend.com/) and verify your sending domain (`yourtaxguide.co.in`).
 2. Create an API key and set `EMAIL_PROVIDER_API_KEY` in your server environment variables.
-3. Set `EMAIL_FROM` (e.g. `Your Tax Guide <noreply@yourtaxguide.co.in>`) and `CONTACT_NOTIFICATION_EMAIL=yourtaxguide9@gmail.com`.
+3. Set `EMAIL_FROM` (e.g. `Your Tax Guide <connect@yourtaxguide.co.in>`) and `CONTACT_NOTIFICATION_EMAIL=connect@yourtaxguide.co.in` (or configure `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS` for Hostinger Email).
 4. Optionally set `SEND_CUSTOMER_ACKNOWLEDGEMENT=true` if you want automated non-promissory acknowledgement emails sent to customers after consent.
 
 ## 4. Spam Protection (Cloudflare Turnstile)
@@ -86,7 +86,7 @@ npm run build
 ## Owner-Supplied Values Still Required Before Launch
 
 1. **Confirmed public phone & WhatsApp number**: `NEXT_PUBLIC_CONTACT_PHONE` and `NEXT_PUBLIC_WHATSAPP_NUMBER` (currently omitted from public UI until confirmed).
-2. **Verified notification inbox**: Confirm `yourtaxguide9@gmail.com` is the active inbox and verify sending domain in Resend.
+2. **Verified notification inbox**: Confirm `connect@yourtaxguide.co.in` is configured via SMTP (`SMTP_HOST`/`SMTP_USER`/`SMTP_PASS`) or Resend (`EMAIL_PROVIDER_API_KEY`).
 3. **Database & Email credentials**: `DATABASE_URL`, `EMAIL_PROVIDER_API_KEY`, `EMAIL_FROM`, `ADMIN_ACCESS_TOKEN`.
 4. **Cloudflare Turnstile keys**: `NEXT_PUBLIC_TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY`.
 5. **Google Search Console & GA4 IDs** (optional): `NEXT_PUBLIC_GSC_VERIFICATION`, `NEXT_PUBLIC_GA_MEASUREMENT_ID`.
