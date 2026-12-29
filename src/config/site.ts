@@ -6,9 +6,9 @@ export const siteConfig = {
   description:
     "Private tax, finance, accounting, and business-compliance consultancy serving clients across India (Pan-India), registered in Agra, Uttar Pradesh.",
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "connect@yourtaxguide.co.in",
-  // Keep phone and WhatsApp blank until the owner confirms the public contact number
-  phone: process.env.NEXT_PUBLIC_CONTACT_PHONE?.trim() || "",
-  whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER?.trim() || "",
+  phone: process.env.NEXT_PUBLIC_CONTACT_PHONE?.trim() || "+91 9259584712",
+  whatsappNumber:
+    process.env.NEXT_PUBLIC_WHATSAPP_NUMBER?.trim() || "+91 9259584712",
   googleBusinessProfileUrl:
     process.env.NEXT_PUBLIC_GOOGLE_BUSINESS_PROFILE_URL?.trim() || "",
   serviceArea: {

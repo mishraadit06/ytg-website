@@ -536,6 +536,30 @@ export default function HomePage() {
                   {siteConfig.email}
                 </a>
               </p>
+              {siteConfig.phone && (
+                <p>
+                  <strong className="text-[#082F66]">Phone:</strong>{" "}
+                  <a
+                    href={`tel:${siteConfig.phone.replace(/\s+/g, "")}`}
+                    className="font-medium text-[#159447] hover:underline"
+                  >
+                    {siteConfig.phone}
+                  </a>
+                </p>
+              )}
+              {siteConfig.whatsappNumber && (
+                <p>
+                  <strong className="text-[#082F66]">WhatsApp:</strong>{" "}
+                  <a
+                    href={`https://wa.me/${siteConfig.whatsappNumber.replace(/[^\d]/g, "")}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-medium text-[#159447] hover:underline"
+                  >
+                    Chat directly on WhatsApp
+                  </a>
+                </p>
+              )}
             </div>
           </div>
 

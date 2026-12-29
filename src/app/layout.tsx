@@ -5,6 +5,7 @@ import { ConsentAnalytics } from "@/components/ConsentAnalytics";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { JsonLd } from "@/components/JsonLd";
+import { WhatsAppFloat } from "@/components/WhatsAppFloat";
 import { isProductionIndexingEnabled, siteConfig } from "@/config/site";
 
 const inter = Inter({
@@ -68,6 +69,7 @@ export default function RootLayout({
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
+        <WhatsAppFloat />
         <ConsentAnalytics measurementId={process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID} />
       </body>
     </html>
