@@ -90,111 +90,60 @@ export const servicesData: ServiceItem[] = [
           "We help reconcile your Form 16, bank statements, and Form 26AS/AIS figures so discrepancies are identified before filing.",
       },
     ],
-    relatedSlugs: ["tds-return-filing", "accounting-services", "gst-return-filing"],
+    relatedSlugs: ["tds-return-filing", "accounting-services", "gst-services"],
     relatedBlogSlugs: [
       "documents-checklist-for-income-tax-return-filing",
       "how-bookkeeping-prevents-gst-and-tds-mismatches",
     ],
   },
   {
-    slug: "gst-registration",
-    title: "GST Registration Services Online",
-    shortTitle: "GST Registration",
+    slug: "gst-services",
+    title: "GST Services (Registration & Return Filing)",
+    shortTitle: "GST Services",
     group: "GST",
-    iconName: "Receipt",
+    iconName: "FileCheck2",
     summary:
-      "End-to-end GST registration online, eligibility checks, document verification, and application support for businesses across India.",
-    seoTitle: "GST Registration Services in India | Your Tax Guide",
+      "End-to-end GST services across India: GST registration online, GSTR-1 & GSTR-3B return filing, GSTR-2B reconciliation, and ongoing GST compliance.",
+    seoTitle: "GST Services: Registration & Return Filing in India | Your Tax Guide",
     seoDescription:
-      "Practical GST registration services in India for proprietors, freelancers, startups, and e-commerce sellers. Clear document checklists and application support.",
+      "Online GST services across India including GST registration, GSTR-1 & GSTR-3B return filing, GSTR-2B input tax credit reconciliation, and ongoing GST compliance.",
     keywords: [
+      "GST Services",
       "GST Registration Online",
-      "GST registration services in India",
-      "GSTIN registration assistance",
-      "business GST registration India",
+      "GST Return Filing Services",
+      "GST compliance India",
+      "GSTR-2B reconciliation",
     ],
     heroLead:
-      "Clear guidance on whether your business requires GST registration, document readiness, and structured online application filing across India.",
+      "Complete GST lifecycle support across India — from evaluating applicability and obtaining your GSTIN to managing monthly/quarterly returns and input tax credit reconciliation.",
     whoIsItFor: [
-      "New businesses and startups crossing applicable statutory thresholds",
-      "Inter-state suppliers, e-commerce sellers, and service providers",
-      "Sole proprietors, partnerships, LLPs, and private limited companies",
-      "Businesses opting for voluntary GST registration for B2B invoicing",
+      "New businesses, startups, and e-commerce sellers requiring GST registration",
+      "Regular GST-registered businesses filing GSTR-1 and GSTR-3B",
+      "Composition scheme taxpayers filing periodic statements",
+      "Businesses needing help resolving GSTR-2B input tax credit mismatches or GST amendments",
     ],
     scopeOfSupport: [
-      "Assessment of GST registration requirement and registration type",
-      "Checklist and verification of business address and identity documents",
-      "Preparation and submission of the GST registration application",
-      "Support with portal clarifications or queries raised during verification",
-      "Post-registration orientation for invoicing and return filing schedules",
+      "Assessment of GST registration requirement and document readiness",
+      "Preparation and submission of GST registration applications and portal query replies",
+      "Review of sales and purchase registers for accurate HSN/SAC and tax classification",
+      "Reconciliation of purchase invoices with GSTR-2B statements before claiming ITC",
+      "Preparation and filing support for monthly/quarterly GST returns and Nil returns",
+      "Guidance on GST amendments, cancellation, or routine department notices",
     ],
     documentsChecklist: [
-      "Identity and address proof of proprietor, partners, or directors",
-      "Business constitution proof (partnership deed, COI, etc., if applicable)",
+      "Identity, address proof, and business constitution proof (for new registration)",
       "Principal place of business proof (electricity bill, rent agreement, NOC)",
-      "Bank account details for the business entity",
+      "Monthly or quarterly sales invoices, credit/debit notes, and purchase bills",
+      "Bank account details and portal access (shared securely post-engagement)",
     ],
     processNote:
-      "Approval timelines and verification steps depend on the GST portal and jurisdictional officer review. We keep you informed at each stage.",
+      "GST registration approvals and statutory due dates are governed by GST portal rules and notifications. We verify current schedules before each filing cycle.",
     faqs: [
       {
         question: "Is GST registration mandatory for every small business?",
         answer:
           "Not always. Applicability depends on aggregate turnover, nature of supply (goods vs. services), inter-state transactions, and e-commerce rules under current GST law.",
       },
-      {
-        question: "What happens after GST registration is approved?",
-        answer:
-          "Once GSTIN is allotted, periodic GST returns must be filed as applicable—even if there are nil transactions in a period.",
-      },
-    ],
-    relatedSlugs: ["gst-return-filing", "msme-udyam-registration", "accounting-services"],
-    relatedBlogSlugs: [
-      "understanding-gst-registration-and-monthly-compliance",
-      "fssai-trademark-msme-checklist-for-new-indian-businesses",
-    ],
-  },
-  {
-    slug: "gst-return-filing",
-    title: "GST Return Filing Services",
-    shortTitle: "GST Return Filing",
-    group: "GST",
-    iconName: "FileCheck2",
-    summary:
-      "Monthly and quarterly GST return filing services, GSTR-2B input tax credit reconciliation, and ongoing GST compliance support.",
-    seoTitle: "GST Return Filing Services | Your Tax Guide",
-    seoDescription:
-      "Reliable online GST return filing services, GSTR-1 & GSTR-3B preparation, GSTR-2B reconciliation, and ongoing GST compliance across India.",
-    keywords: [
-      "GST Return Filing Services",
-      "GST compliance India",
-      "GSTR-1 GSTR-3B filing assistance",
-      "GSTR-2B reconciliation",
-    ],
-    heroLead:
-      "Structured monthly or quarterly GST return preparation, input tax credit reconciliation, and compliance tracking for GST-registered businesses across India.",
-    whoIsItFor: [
-      "Regular GST-registered businesses filing GSTR-1 and GSTR-3B",
-      "Composition scheme taxpayers filing periodic statements",
-      "Service providers, traders, manufacturers, and e-commerce sellers",
-      "Businesses needing help resolving GSTR-2B input tax credit mismatches",
-    ],
-    scopeOfSupport: [
-      "Review of sales and purchase registers for accurate tax classification",
-      "Reconciliation of purchase invoices with GSTR-2B statements",
-      "Preparation and filing support for applicable GST returns",
-      "Challan preparation guidance and compliance calendar reminders",
-      "Assistance with GST amendments, cancellation, or routine notices",
-    ],
-    documentsChecklist: [
-      "Monthly or quarterly sales invoices and credit/debit notes",
-      "Purchase invoices and vendor GST details",
-      "Bank statements or payment summaries for tax adjustment",
-      "Existing GST portal credentials (handled securely after engagement)",
-    ],
-    processNote:
-      "Statutory due dates and late-fee rules are governed by GST notifications and may change. We verify current schedules before each filing cycle.",
-    faqs: [
       {
         question: "Do I need to file GST returns if there were no sales?",
         answer:
@@ -206,7 +155,7 @@ export const servicesData: ServiceItem[] = [
           "Yes. We review purchase records against GSTR-2B to flag missing vendor filings or mismatches before return submission.",
       },
     ],
-    relatedSlugs: ["gst-registration", "accounting-services", "tds-return-filing"],
+    relatedSlugs: ["accounting-services", "tds-return-filing", "msme-udyam-registration"],
     relatedBlogSlugs: [
       "understanding-gst-registration-and-monthly-compliance",
       "how-bookkeeping-prevents-gst-and-tds-mismatches",
@@ -263,7 +212,7 @@ export const servicesData: ServiceItem[] = [
           "Yes, we assist with preparing and submitting TDS correction statements through TRACES where permitted.",
       },
     ],
-    relatedSlugs: ["income-tax-return-filing", "accounting-services", "gst-return-filing"],
+    relatedSlugs: ["income-tax-return-filing", "accounting-services", "gst-services"],
     relatedBlogSlugs: [
       "how-bookkeeping-prevents-gst-and-tds-mismatches",
       "documents-checklist-for-income-tax-return-filing",
@@ -313,7 +262,7 @@ export const servicesData: ServiceItem[] = [
           "Up-to-date books ensure accurate GST input credit tracking, timely TDS reconciliation, and smoother annual ITR preparation.",
       },
     ],
-    relatedSlugs: ["gst-return-filing", "tds-return-filing", "income-tax-return-filing"],
+    relatedSlugs: ["gst-services", "tds-return-filing", "income-tax-return-filing"],
     relatedBlogSlugs: [
       "how-bookkeeping-prevents-gst-and-tds-mismatches",
       "documents-checklist-for-income-tax-return-filing",
@@ -363,7 +312,7 @@ export const servicesData: ServiceItem[] = [
           "Eligibility depends on annual turnover, business activity (manufacturing, trading, catering), and capacity under FSSAI rules. We review your business model before applying.",
       },
     ],
-    relatedSlugs: ["gst-registration", "msme-udyam-registration", "trademark-registration"],
+    relatedSlugs: ["gst-services", "msme-udyam-registration", "trademark-registration"],
     relatedBlogSlugs: [
       "fssai-trademark-msme-checklist-for-new-indian-businesses",
       "understanding-gst-registration-and-monthly-compliance",
@@ -414,7 +363,7 @@ export const servicesData: ServiceItem[] = [
           "A preliminary search helps identify identical or confusingly similar existing marks in your class, reducing the risk of avoidable objections.",
       },
     ],
-    relatedSlugs: ["msme-udyam-registration", "fssai-services", "gst-registration"],
+    relatedSlugs: ["msme-udyam-registration", "fssai-services", "gst-services"],
     relatedBlogSlugs: [
       "fssai-trademark-msme-checklist-for-new-indian-businesses",
     ],
@@ -463,7 +412,7 @@ export const servicesData: ServiceItem[] = [
           "Eligible micro and small service enterprises meeting current statutory criteria can apply under appropriate service NIC codes.",
       },
     ],
-    relatedSlugs: ["gst-registration", "trademark-registration", "accounting-services"],
+    relatedSlugs: ["gst-services", "trademark-registration", "accounting-services"],
     relatedBlogSlugs: [
       "fssai-trademark-msme-checklist-for-new-indian-businesses",
       "understanding-gst-registration-and-monthly-compliance",

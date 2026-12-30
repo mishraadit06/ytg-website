@@ -3,10 +3,10 @@ import { blogArticles } from "../data/blog";
 import { servicesData } from "../data/services";
 
 describe("SEO & internal linking integrity", () => {
-  it("contains all 8 expected service pages with unique slugs and SEO metadata", () => {
-    expect(servicesData).toHaveLength(8);
+  it("contains all 7 expected service pages with unique slugs and SEO metadata", () => {
+    expect(servicesData).toHaveLength(7);
     const slugs = new Set(servicesData.map((s) => s.slug));
-    expect(slugs.size).toBe(8);
+    expect(slugs.size).toBe(7);
 
     for (const service of servicesData) {
       expect(service.seoTitle.length).toBeGreaterThan(20);

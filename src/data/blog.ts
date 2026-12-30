@@ -79,7 +79,7 @@ export const blogArticles: BlogArticle[] = [
     updatedAt: "2026-12-12",
     author: "Your Tax Guide Editorial Team",
     readingTime: "5 min read",
-    relatedServiceSlug: "gst-registration",
+    relatedServiceSlug: "gst-services",
     officialSources: [
       { label: "Goods and Services Tax (GST) Portal", url: "https://www.gst.gov.in/" },
     ],

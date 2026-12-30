@@ -35,7 +35,7 @@ const aboutServices = [
   },
   {
     title: "GST Registration and GST Return Filing",
-    href: "/services/gst-registration/",
+    href: "/services/gst-services/",
     icon: FileCheck2,
   },
   {
