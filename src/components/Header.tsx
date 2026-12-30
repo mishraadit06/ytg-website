@@ -33,6 +33,8 @@ export function Header() {
     return () => document.removeEventListener("mousedown", handleClickOutside);
   }, []);
 
+  const assistanceHref = pathname === "/" ? "#enquiry-section" : "/contact/";
+
   return (
     <header className="sticky top-0 z-40 border-b border-[#dce4f0] bg-white/95 backdrop-blur-sm">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-2.5 sm:px-6 lg:px-8">
@@ -70,16 +72,6 @@ export function Header() {
             }`}
           >
             Home
-          </Link>
-          <Link
-            href="/about/"
-            className={`rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
-              pathname.startsWith("/about")
-                ? "bg-[#eef3f9] text-[#082F66]"
-                : "text-slate-700 hover:bg-slate-50 hover:text-[#082F66]"
-            }`}
-          >
-            About
           </Link>
 
           <div ref={dropdownRef} className="relative">
@@ -125,6 +117,17 @@ export function Header() {
           </div>
 
           <Link
+            href="/about/"
+            className={`rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
+              pathname.startsWith("/about")
+                ? "bg-[#eef3f9] text-[#082F66]"
+                : "text-slate-700 hover:bg-slate-50 hover:text-[#082F66]"
+            }`}
+          >
+            About
+          </Link>
+
+          <Link
             href="/blog/"
             className={`rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
               pathname.startsWith("/blog")
@@ -148,16 +151,16 @@ export function Header() {
 
         <div className="flex items-center gap-2">
           <Link
-            href="/contact/"
+            href={assistanceHref}
             onClick={() =>
               trackConversionEvent("service_cta_click", {
                 location: "header",
-                label: "Get a Consultation",
+                label: "Get Assistance",
               })
             }
             className="hidden rounded-lg bg-[#159447] px-4 py-2 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#107638] sm:inline-flex"
           >
-            Get a Consultation
+            Get Assistance
           </Link>
 
           <button
@@ -181,22 +184,20 @@ export function Header() {
           <div className="flex flex-col gap-1">
             <Link
               href="/"
-              className="rounded-lg px-3 py-2.5 text-sm font-medium text-[#082F66] hover:bg-[#eef3f9]"
+              className={`rounded-lg px-3 py-2.5 text-sm font-medium ${
+                pathname === "/"
+                  ? "bg-[#eef3f9] text-[#082F66]"
+                  : "text-[#082F66] hover:bg-[#eef3f9]"
+              }`}
             >
               Home
-            </Link>
-            <Link
-              href="/about/"
-              className="rounded-lg px-3 py-2.5 text-sm font-medium text-[#082F66] hover:bg-[#eef3f9]"
-            >
-              About
             </Link>
             <div className="rounded-lg bg-[#f6f8fb] p-2">
               <Link
                 href="/services/"
                 className="block rounded-md px-2 py-1.5 text-sm font-semibold text-[#082F66]"
               >
-                All Services
+                Services
               </Link>
               <div className="mt-1 grid grid-cols-1 gap-0.5 pl-2">
                 {servicesData.map((service) => (
@@ -211,22 +212,47 @@ export function Header() {
               </div>
             </div>
             <Link
-              href="/blog/"
-              className="rounded-lg px-3 py-2.5 text-sm font-medium text-[#082F66] hover:bg-[#eef3f9]"
+              href="/about/"
+              className={`rounded-lg px-3 py-2.5 text-sm font-medium ${
+                pathname.startsWith("/about")
+                  ? "bg-[#eef3f9] text-[#082F66]"
+                  : "text-[#082F66] hover:bg-[#eef3f9]"
+              }`}
             >
-              Blog &amp; Resources
+              About
+            </Link>
+            <Link
+              href="/blog/"
+              className={`rounded-lg px-3 py-2.5 text-sm font-medium ${
+                pathname.startsWith("/blog")
+                  ? "bg-[#eef3f9] text-[#082F66]"
+                  : "text-[#082F66] hover:bg-[#eef3f9]"
+              }`}
+            >
+              Blog
             </Link>
             <Link
               href="/contact/"
-              className="rounded-lg px-3 py-2.5 text-sm font-medium text-[#082F66] hover:bg-[#eef3f9]"
+              className={`rounded-lg px-3 py-2.5 text-sm font-medium ${
+                pathname.startsWith("/contact")
+                  ? "bg-[#eef3f9] text-[#082F66]"
+                  : "text-[#082F66] hover:bg-[#eef3f9]"
+              }`}
             >
               Contact
             </Link>
             <Link
-              href="/contact/"
-              className="mt-2 rounded-lg bg-[#159447] px-4 py-2.5 text-center text-sm font-semibold text-white hover:bg-[#107638]"
+              href={assistanceHref}
+              onClick={() => {
+                setMobileOpen(false);
+                trackConversionEvent("service_cta_click", {
+                  location: "mobile_header",
+                  label: "Get Assistance",
+                });
+              }}
+              className="mt-2 rounded-lg bg-[#159447] px-4 py-2.5 text-center text-sm font-semibold text-white transition-colors hover:bg-[#107638]"
             >
-              Get a Consultation
+              Get Assistance
             </Link>
           </div>
         </nav>
