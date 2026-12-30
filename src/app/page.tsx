@@ -13,9 +13,12 @@ import {
 import { EnquiryForm } from "@/components/EnquiryForm";
 import { JsonLd } from "@/components/JsonLd";
 import { ServiceIcon } from "@/components/ServiceIcon";
+import {
+  homepagePricingList,
+  PRICING_DISCLAIMER,
+} from "@/config/pricing";
 import { siteConfig } from "@/config/site";
 import { blogArticles } from "@/data/blog";
-import { servicesData } from "@/data/services";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
@@ -270,37 +273,52 @@ export default function HomePage() {
         </div>
 
         <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {servicesData.map((service) => (
-            <Link
-              key={service.slug}
-              href={`/services/${service.slug}/`}
+          {homepagePricingList.map((item) => (
+            <div
+              key={item.id}
               className="group flex flex-col justify-between rounded-2xl border border-[#dce4f0] bg-white p-6 transition-all hover:border-[#159447]/60 hover:shadow-md"
             >
               <div>
                 <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-[#eef3f9] text-[#082F66] transition-colors group-hover:bg-[#159447] group-hover:text-white">
-                  <ServiceIcon name={service.iconName} className="h-5 w-5" />
+                  <ServiceIcon name={item.iconName} className="h-5 w-5" />
                 </div>
-                <p className="mt-4 text-xs font-semibold uppercase tracking-wider text-[#159447]">
-                  {service.group}
+                <p className="mt-4 text-xs font-semibold uppercase tracking-wider text-[#082F66]/70">
+                  {item.category}
                 </p>
                 <h3 className="mt-1 text-lg font-bold text-[#082F66]">
-                  {service.shortTitle}
+                  <Link
+                    href={`/services/${item.serviceSlug}/`}
+                    className="hover:text-[#159447]"
+                  >
+                    {item.title}
+                  </Link>
                 </h3>
+                <p className="mt-2 text-sm font-bold text-[#159447]">
+                  {item.priceLabel}
+                </p>
                 <p className="mt-2 text-sm leading-relaxed text-slate-600">
-                  {service.summary}
+                  {item.summary}
                 </p>
               </div>
-              <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-[#082F66] group-hover:text-[#159447]">
-                Learn more
-                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-              </span>
-            </Link>
+              <div className="mt-5 flex items-center justify-between gap-2 border-t border-slate-100 pt-4">
+                <Link
+                  href={`/services/${item.serviceSlug}/`}
+                  className="inline-flex items-center gap-1 text-xs font-semibold text-[#082F66] hover:text-[#159447]"
+                >
+                  Details
+                  <ArrowRight className="h-3.5 w-3.5" />
+                </Link>
+                <Link
+                  href={`/contact/?service=${encodeURIComponent(item.enquiryServiceName)}`}
+                  className="inline-flex items-center rounded-lg bg-[#159447] px-3 py-1.5 text-xs font-semibold text-white transition-colors hover:bg-[#107638]"
+                >
+                  Get Assistance
+                </Link>
+              </div>
+            </div>
           ))}
 
-          <Link
-            href="/contact/"
-            className="group flex flex-col justify-between rounded-2xl border border-[#159447]/30 bg-[#f2fbf5] p-6 transition-all hover:border-[#159447] hover:shadow-md"
-          >
+          <div className="group flex flex-col justify-between rounded-2xl border border-[#159447]/30 bg-[#f2fbf5] p-6 transition-all hover:border-[#159447] hover:shadow-md">
             <div>
               <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-[#159447] text-white">
                 <MessageSquareText className="h-5 w-5" />
@@ -316,12 +334,21 @@ export default function HomePage() {
                 requirement and we will guide you on the right scope.
               </p>
             </div>
-            <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-[#159447]">
-              Get Expert Assistance
-              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-            </span>
-          </Link>
+            <div className="mt-5 border-t border-[#159447]/15 pt-4">
+              <Link
+                href="/contact/"
+                className="inline-flex w-full items-center justify-center gap-1.5 rounded-lg bg-[#159447] px-3 py-2 text-xs font-semibold text-white transition-colors hover:bg-[#107638]"
+              >
+                Get Assistance
+                <ArrowRight className="h-3.5 w-3.5" />
+              </Link>
+            </div>
+          </div>
         </div>
+
+        <p className="mt-6 rounded-xl border border-[#dce4f0] bg-[#f6f8fb] px-4 py-3 text-xs leading-relaxed text-slate-600">
+          {PRICING_DISCLAIMER}
+        </p>
       </section>
 
       {/* Who We Help */}

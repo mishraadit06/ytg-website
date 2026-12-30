@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { servicePricingList } from "../config/pricing";
 import { blogArticles } from "../data/blog";
 import { servicesData } from "../data/services";
 
@@ -33,6 +34,15 @@ describe("SEO & internal linking integrity", () => {
     const serviceSlugs = new Set(servicesData.map((s) => s.slug));
     for (const article of blogArticles) {
       expect(serviceSlugs.has(article.relatedServiceSlug)).toBe(true);
+    }
+  });
+
+  it("ensures all 8 pricing entries link to valid service pages", () => {
+    expect(servicePricingList).toHaveLength(8);
+    const serviceSlugs = new Set(servicesData.map((s) => s.slug));
+    for (const item of servicePricingList) {
+      expect(serviceSlugs.has(item.serviceSlug)).toBe(true);
+      expect(item.priceLabel).toContain("₹");
     }
   });
 });

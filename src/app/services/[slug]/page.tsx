@@ -5,6 +5,7 @@ import { ArrowRight, CheckCircle2, FileText, Info } from "lucide-react";
 import { EnquiryForm } from "@/components/EnquiryForm";
 import { JsonLd } from "@/components/JsonLd";
 import { ServiceIcon } from "@/components/ServiceIcon";
+import { getPricingForServiceSlug, PRICING_DISCLAIMER } from "@/config/pricing";
 import { siteConfig } from "@/config/site";
 import { blogArticles } from "@/data/blog";
 import { getServiceBySlug, servicesData } from "@/data/services";
@@ -46,6 +47,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
   const relatedArticles = blogArticles.filter((a) =>
     service.relatedBlogSlugs.includes(a.slug)
   );
+  const servicePricing = getPricingForServiceSlug(service.slug);
 
   const serviceJsonLd = {
     "@context": "https://schema.org",
@@ -131,6 +133,31 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
               <p className="mt-4 max-w-3xl text-base leading-relaxed text-slate-700">
                 {service.heroLead}
               </p>
+
+              {servicePricing.length > 0 && (
+                <div className="mt-5 flex flex-wrap gap-3">
+                  {servicePricing.map((pricing) => (
+                    <div
+                      key={pricing.id}
+                      className="rounded-xl border border-[#159447]/30 bg-white px-4 py-2.5 shadow-sm"
+                    >
+                      {servicePricing.length > 1 && (
+                        <p className="text-xs font-semibold text-[#082F66]">
+                          {pricing.title}
+                        </p>
+                      )}
+                      <p className="text-sm font-bold text-[#159447] sm:text-base">
+                        {pricing.priceLabel}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              )}
+
+              <p className="mt-3 max-w-3xl text-xs leading-relaxed text-slate-600">
+                {PRICING_DISCLAIMER}
+              </p>
+
               <div className="mt-6 flex flex-wrap gap-3">
                 <Link
                   href="#service-enquiry"
