@@ -22,6 +22,11 @@ const nextConfig: NextConfig = {
         destination: "/services/",
         permanent: true,
       },
+      {
+        source: "/terms/",
+        destination: "/terms-of-use/",
+        permanent: true,
+      },
     ];
   },
   async headers() {

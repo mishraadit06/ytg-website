@@ -33,7 +33,7 @@ export const siteConfig = {
   legalLinks: [
     { label: "Privacy Policy", href: "/privacy-policy/" },
     { label: "Disclaimer", href: "/disclaimer/" },
-    { label: "Terms of Use", href: "/terms/" },
+    { label: "Terms of Use", href: "/terms-of-use/" },
   ],
 } as const;
 
