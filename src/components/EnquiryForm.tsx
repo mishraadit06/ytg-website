@@ -395,20 +395,34 @@ export function EnquiryForm({
         </div>
       )}
 
-      <button
-        type="submit"
-        disabled={submitState.status === "submitting"}
-        className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#159447] px-6 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#107638] disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto"
-      >
-        {submitState.status === "submitting" ? (
-          <>
-            <Loader2 className="h-4 w-4 animate-spin" />
-            Submitting Enquiry...
-          </>
-        ) : (
-          "Submit Enquiry"
-        )}
-      </button>
+      <div className="space-y-2">
+        <p className="text-xs leading-relaxed text-slate-600">
+          By submitting this form, you acknowledge that your information will be
+          handled in accordance with our{" "}
+          <Link
+            href="/privacy-policy/"
+            className="font-semibold text-[#082F66] underline hover:text-[#159447]"
+          >
+            Privacy Policy
+          </Link>
+          .
+        </p>
+
+        <button
+          type="submit"
+          disabled={submitState.status === "submitting"}
+          className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#159447] px-6 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#107638] disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto"
+        >
+          {submitState.status === "submitting" ? (
+            <>
+              <Loader2 className="h-4 w-4 animate-spin" />
+              Submitting Enquiry...
+            </>
+          ) : (
+            "Submit Enquiry"
+          )}
+        </button>
+      </div>
     </form>
   );
 }
