@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { Mail, MapPin, Phone, MessageCircle } from "lucide-react";
+import { Mail, Phone, MessageCircle } from "lucide-react";
 import { siteConfig } from "@/config/site";
 import { servicesData } from "@/data/services";
 import { trackConversionEvent } from "@/lib/analytics";
@@ -99,18 +99,9 @@ export function Footer() {
           {/* Contact */}
           <div>
             <h2 className="text-sm font-semibold uppercase tracking-wider text-[#7be0a2]">
-              Contact &amp; Location
+              Contact Us
             </h2>
             <ul className="mt-4 space-y-3 text-sm text-slate-200">
-              <li className="flex items-start gap-2.5">
-                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#7be0a2]" />
-                <span>
-                  {siteConfig.serviceArea.label}
-                  <span className="mt-0.5 block text-xs text-slate-300">
-                    Serving clients Pan-India online
-                  </span>
-                </span>
-              </li>
               <li className="flex items-start gap-2.5">
                 <Mail className="mt-0.5 h-4 w-4 shrink-0 text-[#7be0a2]" />
                 <a

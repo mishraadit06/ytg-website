@@ -8,13 +8,8 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
-        source: "/services/gst-registration/",
-        destination: "/services/gst-services/",
-        permanent: true,
-      },
-      {
-        source: "/services/gst-return-filing/",
-        destination: "/services/gst-services/",
+        source: "/services/gst-services/",
+        destination: "/services/gst-registration/",
         permanent: true,
       },
       {

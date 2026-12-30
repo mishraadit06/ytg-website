@@ -43,7 +43,7 @@ export function Header() {
         >
           <Image
             src="/images/logo-256.png"
-            alt={`${siteConfig.name} logo`}
+            alt={`${siteConfig.name} — ${siteConfig.tagline} logo`}
             width={48}
             height={48}
             priority

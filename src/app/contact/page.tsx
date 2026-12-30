@@ -8,7 +8,7 @@ import { buildPageMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildPageMetadata({
   title: `Contact Us | ${siteConfig.name}`,
   description:
-    "Submit a consultation enquiry to Your Tax Guide for ITR filing, GST, TDS, business compliance, FSSAI, Trademark, MSME/Udyam, or accounting support across India. Registered in Agra, Uttar Pradesh.",
+    "Submit a consultation enquiry to Your Tax Guide for online ITR filing, GST, TDS, business compliance, FSSAI, Trademark, MSME/Udyam, or accounting support across India.",
   path: "/contact/",
 });
 

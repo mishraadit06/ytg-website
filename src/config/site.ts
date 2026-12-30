@@ -4,7 +4,7 @@ export const siteConfig = {
   domain: "yourtaxguide.co.in",
   url: (process.env.NEXT_PUBLIC_SITE_URL || "https://yourtaxguide.co.in").replace(/\/$/, ""),
   description:
-    "Private tax, finance, accounting, and business-compliance consultancy serving clients across India (Pan-India), registered in Agra, Uttar Pradesh.",
+    "Private tax, finance, accounting, and business-compliance consultancy providing online ITR filing, GST, TDS, FSSAI, trademark, MSME, and accounting services across India.",
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "connect@yourtaxguide.co.in",
   phone: process.env.NEXT_PUBLIC_CONTACT_PHONE?.trim() || "+91 9259584712",
   whatsappNumber:
@@ -12,12 +12,10 @@ export const siteConfig = {
   googleBusinessProfileUrl:
     process.env.NEXT_PUBLIC_GOOGLE_BUSINESS_PROFILE_URL?.trim() || "",
   serviceArea: {
-    city: "Agra",
-    state: "Uttar Pradesh",
     country: "India",
-    label: "Registered in Agra, Uttar Pradesh, India",
+    label: "Online Services Across India (Pan-India)",
     coverageNote:
-      "Serving clients across India (Pan-India) online. Registered location: Agra, Uttar Pradesh, India.",
+      "Serving individuals, freelancers, startups, and businesses across India (Pan-India) online.",
   },
   privateConsultancyNotice:
     "Your Tax Guide is a private tax, accounting, and business-compliance consultancy. It is not a government department, statutory authority, or official government portal.",

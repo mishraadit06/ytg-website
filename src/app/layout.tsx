@@ -43,18 +43,12 @@ export default function RootLayout({
 }>) {
   const organizationJsonLd = {
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
+    "@type": "Organization",
     name: siteConfig.name,
     url: siteConfig.url,
     logo: `${siteConfig.url}/images/Logo-c.png`,
     email: siteConfig.email,
     ...(siteConfig.phone ? { telephone: siteConfig.phone } : {}),
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Agra",
-      addressRegion: "Uttar Pradesh",
-      addressCountry: "IN",
-    },
     areaServed: {
       "@type": "Country",
       name: "India",
@@ -62,10 +56,18 @@ export default function RootLayout({
     description: siteConfig.description,
   };
 
+  const websiteJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: siteConfig.name,
+    url: siteConfig.url,
+  };
+
   return (
     <html lang="en" className={inter.variable}>
       <body className="flex min-h-screen flex-col font-sans antialiased">
         <JsonLd data={organizationJsonLd} />
+        <JsonLd data={websiteJsonLd} />
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />

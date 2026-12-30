@@ -6,6 +6,7 @@ import { EnquiryForm } from "@/components/EnquiryForm";
 import { JsonLd } from "@/components/JsonLd";
 import { ServiceIcon } from "@/components/ServiceIcon";
 import { siteConfig } from "@/config/site";
+import { blogArticles } from "@/data/blog";
 import { getServiceBySlug, servicesData } from "@/data/services";
 import { buildPageMetadata } from "@/lib/seo";
 
@@ -41,6 +42,9 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
 
   const relatedServices = servicesData.filter((s) =>
     service.relatedSlugs.includes(s.slug)
+  );
+  const relatedArticles = blogArticles.filter((a) =>
+    service.relatedBlogSlugs.includes(a.slug)
   );
 
   const serviceJsonLd = {
@@ -242,6 +246,31 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                       </p>
                       <p className="mt-1 text-sm font-bold text-[#082F66]">
                         {rel.shortTitle}
+                      </p>
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {/* Related Blog Articles */}
+            {relatedArticles.length > 0 && (
+              <div>
+                <h2 className="text-xl font-bold text-[#082F66]">
+                  Helpful Guides &amp; Resources
+                </h2>
+                <div className="mt-4 grid gap-4 sm:grid-cols-2">
+                  {relatedArticles.map((article) => (
+                    <Link
+                      key={article.slug}
+                      href={`/blog/${article.slug}/`}
+                      className="rounded-xl border border-[#dce4f0] bg-[#f6f8fb] p-4 transition-colors hover:border-[#159447]"
+                    >
+                      <p className="text-xs font-semibold text-[#159447]">
+                        {article.category}
+                      </p>
+                      <p className="mt-1 text-sm font-bold text-[#082F66]">
+                        {article.title}
                       </p>
                     </Link>
                   ))}

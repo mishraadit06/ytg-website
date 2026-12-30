@@ -19,9 +19,9 @@ import { servicesData } from "@/data/services";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: `${siteConfig.name} | Pan-India Tax & Business Compliance Consultancy`,
+  title: "Income Tax, GST & Business Compliance Services | Your Tax Guide",
   description:
-    "Practical support for Income Tax Return (ITR) filing, GST, TDS, business compliance, FSSAI, Trademark, MSME/Udyam, and accounting across India.",
+    "Your Tax Guide provides online ITR filing, GST registration, GST return filing, TDS, FSSAI, trademark, MSME and accounting services across India.",
   path: "/",
 });
 
@@ -124,7 +124,7 @@ const homeFaqs = [
   {
     question: "Where are your services available?",
     answer:
-      "We serve individuals, freelancers, startups, and businesses across India (Pan-India) through online consultation and compliance support. Our firm is registered in Agra, Uttar Pradesh.",
+      "We serve individuals, freelancers, startups, and businesses across India (Pan-India) through online consultation and compliance support.",
     linkHref: "/contact/",
     linkLabel: "Contact Us",
   },
@@ -167,19 +167,23 @@ export default function HomePage() {
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 sm:px-6 sm:py-20 lg:grid-cols-12 lg:px-8">
           <div className="lg:col-span-7">
             <div className="inline-flex items-center gap-2 rounded-full border border-[#159447]/30 bg-white px-3.5 py-1 text-xs font-semibold text-[#159447]">
-              <span>{siteConfig.tagline}</span>
+              <span>Online Services in India</span>
               <span className="text-slate-300">&bull;</span>
-              <span className="text-[#082F66]">Pan-India Online Support</span>
+              <span className="text-[#082F66]">Pan-India Consultancy</span>
             </div>
 
             <h1 className="mt-5 text-3xl font-bold tracking-tight text-[#082F66] sm:text-5xl sm:leading-[1.12]">
-              Tax &amp; Business Compliance, Made Simple
+              Tax &amp; Finance Made Simple
             </h1>
 
-            <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-700 sm:text-lg">
-              Practical support for income tax, GST, TDS, registrations, and
-              accounting &mdash; helping individuals and businesses stay organised
-              and compliant.
+            <p className="mt-4 text-lg font-semibold leading-snug text-[#159447] sm:text-xl">
+              Income Tax, GST &amp; Business Compliance Services Across India.
+            </p>
+
+            <p className="mt-3 max-w-2xl text-base leading-relaxed text-slate-700 sm:text-lg">
+              Your trusted online partner for Income Tax Return Filing, GST
+              Registration, GST Returns, TDS, FSSAI, Trademark, MSME and
+              Accounting Services.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3.5">
@@ -187,14 +191,14 @@ export default function HomePage() {
                 href="#enquiry-section"
                 className="inline-flex items-center gap-2 rounded-lg bg-[#159447] px-6 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#107638]"
               >
-                Get a Consultation
+                Get Expert Assistance
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <Link
                 href="/services/"
                 className="inline-flex items-center gap-2 rounded-lg border border-[#082F66] bg-white px-6 py-3 text-sm font-semibold text-[#082F66] transition-colors hover:bg-[#eef3f9]"
               >
-                View Our Services
+                Explore Our Services
               </Link>
             </div>
 
@@ -220,11 +224,11 @@ export default function HomePage() {
 
               <ul className="mt-5 space-y-3">
                 {[
-                  "Income Tax Return (ITR) Filing & Reconciliation",
-                  "GST Registration & Monthly/Quarterly Returns",
-                  "TDS Return Filing & Form 16/16A Support",
-                  "Bookkeeping & Small Business Accounting",
-                  "FSSAI, Trademark & MSME/Udyam Assistance",
+                  "Online ITR Filing & Income Tax Return Reconciliation",
+                  "GST Registration Online & Monthly/Quarterly GST Returns",
+                  "TDS Return Filing & Form 16/16A Compliance",
+                  "Online Accounting Services & Small Business Bookkeeping",
+                  "FSSAI Registration, Trademark Registration India & MSME",
                 ].map((item) => (
                   <li
                     key={item}
@@ -237,8 +241,8 @@ export default function HomePage() {
               </ul>
 
               <div className="mt-6 rounded-xl bg-[#f6f8fb] p-4 text-xs leading-relaxed text-slate-600">
-                Serving clients across <strong>India (Pan-India)</strong> online.
-                Registered in <strong>Agra, Uttar Pradesh</strong>.
+                Serving clients across <strong>India (Pan-India)</strong> with
+                structured online tax and compliance support.
               </div>
             </div>
           </div>
@@ -253,7 +257,7 @@ export default function HomePage() {
               Our Services
             </p>
             <h2 className="mt-1 text-2xl font-bold tracking-tight text-[#082F66] sm:text-3xl">
-              Tax, Registration &amp; Accounting Solutions
+              Online Tax, Registration &amp; Business Compliance Services
             </h2>
           </div>
           <Link
@@ -292,31 +296,6 @@ export default function HomePage() {
               </span>
             </Link>
           ))}
-
-          <Link
-            href="/contact/"
-            className="group flex flex-col justify-between rounded-2xl border border-[#159447]/30 bg-[#f2fbf5] p-6 transition-all hover:border-[#159447] hover:shadow-md"
-          >
-            <div>
-              <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-[#159447] text-white">
-                <MessageSquareText className="h-5 w-5" />
-              </div>
-              <p className="mt-4 text-xs font-semibold uppercase tracking-wider text-[#159447]">
-                Custom Requirement
-              </p>
-              <h3 className="mt-1 text-lg font-bold text-[#082F66]">
-                Need Combined Support?
-              </h3>
-              <p className="mt-2 text-sm leading-relaxed text-slate-600">
-                Not sure which filing or registration applies first? Share your
-                requirement and we will guide you on the right scope.
-              </p>
-            </div>
-            <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-[#159447]">
-              Request a Consultation
-              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-            </span>
-          </Link>
         </div>
       </section>
 

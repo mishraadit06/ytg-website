@@ -47,7 +47,7 @@ function buildCustomerAckHtml(data: EnquiryInput): string {
       <p>We have received your enquiry regarding <strong>${escapeHtml(data.serviceRequired)}</strong>.</p>
       <p>Our team will review your requirement and reach out via your preferred contact method to discuss next steps.</p>
       <p style="color: #475569; font-size: 13px;">Note: Please do not reply with sensitive documents such as PAN, Aadhaar, or bank statements unless a secure sharing method has been arranged with our team.</p>
-      <p>Regards,<br/><strong>Your Tax Guide</strong><br/>Registered in Agra, Uttar Pradesh, India</p>
+      <p>Regards,<br/><strong>Your Tax Guide</strong><br/>Online Tax &amp; Business Compliance Consultancy — India</p>
     </div>
   `;
 }

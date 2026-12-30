@@ -53,9 +53,9 @@ export default function AboutPage() {
             small businesses can stay organised without unnecessary confusion.
           </p>
           <p className="mt-3 text-base leading-relaxed text-slate-700">
-            Registered in <strong>Agra, Uttar Pradesh</strong>, we serve clients
-            across <strong>India (Pan-India)</strong> through structured online
-            consultation and compliance assistance.
+            Registered in <strong>Agra, Uttar Pradesh, India</strong>, we serve
+            clients across <strong>India (Pan-India)</strong> through structured
+            online consultation and compliance assistance.
           </p>
         </div>
 
