@@ -56,29 +56,6 @@ export default function DisclaimerPage() {
           <h1 className="mt-4 text-3xl font-bold tracking-tight text-[#082F66] sm:text-4xl">
             Disclaimer
           </h1>
-
-          <div className="mt-4 flex flex-wrap gap-x-6 gap-y-1.5 text-xs font-medium text-slate-600">
-            <span>
-              <strong className="text-[#082F66]">Effective Date:</strong> 30
-              December 2026
-            </span>
-            <span>
-              <strong className="text-[#082F66]">Last Updated:</strong> 30
-              December 2026
-            </span>
-            <span>
-              <strong className="text-[#082F66]">Website:</strong>{" "}
-              <a
-                href="https://yourtaxguide.co.in/"
-                className="text-[#159447] hover:underline"
-              >
-                https://yourtaxguide.co.in/
-              </a>
-            </span>
-            <span>
-              <strong className="text-[#082F66]">Business:</strong> Your Tax Guide
-            </span>
-          </div>
         </div>
       </section>
 
